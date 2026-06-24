@@ -1,7 +1,7 @@
 version: '3.8'
 services:
   zookeeper:
-    image: bitnami/zookeeper:3
+    image: bitnami/zookeeper:3.8.1
     environment:
       - ALLOW_ANONYMOUS_LOGIN=yes
     ports:
